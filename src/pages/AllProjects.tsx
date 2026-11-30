@@ -8,7 +8,7 @@ import { projectDetails } from "../data/projectDetails";
 
 export const AllProjects = () => {
     const projects = Object.values(projectDetails);
-    const [filter, setFilter] = useState<'all' | 'personal' | 'freelance'>('all');
+    const [filter, setFilter] = useState<'all' | 'freelance'>('all');
     const isInDevelopmentStatus = (status: string) => status.toLowerCase().includes("development");
 
     const filteredProjects = projects.filter(project =>
@@ -42,7 +42,7 @@ export const AllProjects = () => {
 
                         {/* Filter */}
                         <div className="flex items-center gap-1 p-1 bg-surface-hover/40 border border-border/50 rounded-xl self-start">
-                            {(['all', 'personal', 'freelance'] as const).map((type) => (
+                            {(['all', 'freelance'] as const).map((type) => (
                                 <button
                                     key={type}
                                     onClick={() => setFilter(type)}

@@ -147,6 +147,38 @@ export const projectDetails: Record<string, ProjectDetail> = {
         github: "",
         category: "personal"
     },
+    "wink": {
+        id: "wink",
+        title: "Wink",
+        tagline: "A tiny Windows system-tray utility built with Rust that keeps your computer awake and prevents display sleep.",
+        timeline: "1 week",
+        role: "Solo Developer",
+        team: "Solo",
+        status: "v0.1.0 Released",
+        overview: "Wink is a Windows system-tray utility that keeps your PC awake and prevents the display from turning off. It works without modifying Windows power plans.",
+        features: [
+            "Stay awake: blocks system sleep and display timeout via Windows API execution states.",
+            "Allow sleep: restores default power behavior with one click.",
+            "Runs silently in the system tray with a minimal resource footprint.",
+            "Ships with an NSIS installer."
+        ],
+        whyBuilt: [
+            "I needed a lightweight, zero-overhead way to keep my Windows PC awake during long tasks without changing Windows power plans."
+        ],
+        techStack: [
+            { name: "Rust", icon: "https://ik.imagekit.io/shubhampathak/portfolio/rust.png?tr=f-auto,lo-true" },
+            { name: "Windows API", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" }
+        ],
+        image: "https://ik.imagekit.io/shubhampathak/portfolio/wink_icon.png",
+        screenshots: [
+            "https://ik.imagekit.io/shubhampathak/portfolio/s1.png",
+            "https://ik.imagekit.io/shubhampathak/portfolio/s2.png"
+        ],
+        github: "https://github.com/shubham-pathak1/wink",
+        downloadLink: "https://github.com/shubham-pathak1/wink/releases",
+        ctaLabel: "Download Release",
+        category: "personal"
+    },
     "kanha-salad": {
         id: "kanha-salad",
         title: "Kanha Salad",

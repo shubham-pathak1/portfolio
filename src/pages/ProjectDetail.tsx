@@ -76,7 +76,7 @@ export const ProjectDetail = () => {
                     <header className="mb-16 fade-in">
                         <div className="mb-6">
                             <div className="flex items-center gap-4 md:gap-5 mb-4">
-                                {project.id === 'orca' && (
+                                {['orca', 'wink'].includes(project.id) && (
                                     <div className="w-14 h-14 md:w-16 md:h-16 shrink-0">
                                         <motion.img
                                             layoutId={`project-image-${project.id}`}
@@ -121,7 +121,7 @@ export const ProjectDetail = () => {
                     </header>
 
                     {/* Hero Image */}
-                    {project.image && project.id !== 'orca' && (
+                    {project.image && !['orca', 'wink'].includes(project.id) && (
                         <div className="mb-20 rounded-2xl overflow-hidden border border-border aspect-video bg-surface-hover">
                             <motion.img
                                 layoutId={`project-image-${project.id}`}
