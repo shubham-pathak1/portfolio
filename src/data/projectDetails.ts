@@ -68,6 +68,29 @@ export const projectDetails: Record<string, ProjectDetail> = {
         liveLink: "https://shonen-app.vercel.app/",
         category: "personal"
     },
+    "tribunal": {
+        id: "tribunal",
+        title: "Tribunal",
+        tagline: "A phishing-detection browser extension built with React, Flask, and Firebase, featuring targeted DOM extraction for Gmail and Outlook.",
+        timeline: "2 months",
+        role: "Frontend Developer",
+        team: "Team of 4",
+        status: "Completed",
+        overview: "Tribunal is a phishing-detection browser extension designed to protect users against malicious emails. It implements targeted email-content extraction from Gmail and Outlook web interfaces using DOM filtering, connects to a Flask authentication backend, and includes a landing page and an admin dashboard for user management and usage statistics.",
+        features: [
+            "Implemented email-content extraction from Gmail and Outlook using targeted DOM filtering for a phishing-detection browser extension.",
+            "Integrated Flask-based authentication and tested extraction across Chrome, Firefox, Gmail, and Outlook.",
+            "Developed the landing page and admin dashboard for user management and usage statistics."
+        ],
+        techStack: [
+            { name: "JavaScript", icon: "https://ik.imagekit.io/shubhampathak/portfolio/icons/javascript-original.svg" },
+            { name: "React", icon: "https://ik.imagekit.io/shubhampathak/portfolio/icons/react-original.svg" },
+            { name: "Flask", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg", isDarkIcon: true },
+            { name: "Firebase", icon: "https://ik.imagekit.io/shubhampathak/portfolio/icons/firebase-plain.svg" }
+        ],
+        github: "",
+        category: "personal"
+    },
     "orca": {
         id: "orca",
         title: "Orca",
@@ -122,29 +145,6 @@ export const projectDetails: Record<string, ProjectDetail> = {
         liveLink: "https://orca-music.vercel.app/",
         downloadLink: "https://github.com/shubham-pathak1/orca/tags",
         ctaLabel: "Download Release",
-        category: "personal"
-    },
-    "tribunal": {
-        id: "tribunal",
-        title: "Tribunal",
-        tagline: "A phishing-detection browser extension built with React, Flask, and Firebase, featuring targeted DOM extraction for Gmail and Outlook.",
-        timeline: "2 months",
-        role: "Frontend Developer",
-        team: "Team of 4",
-        status: "Completed",
-        overview: "Tribunal is a phishing-detection browser extension designed to protect users against malicious emails. It implements targeted email-content extraction from Gmail and Outlook web interfaces using DOM filtering, connects to a Flask authentication backend, and includes a landing page and an admin dashboard for user management and usage statistics.",
-        features: [
-            "Implemented email-content extraction from Gmail and Outlook using targeted DOM filtering for a phishing-detection browser extension.",
-            "Integrated Flask-based authentication and tested extraction across Chrome, Firefox, Gmail, and Outlook.",
-            "Developed the landing page and admin dashboard for user management and usage statistics."
-        ],
-        techStack: [
-            { name: "JavaScript", icon: "https://ik.imagekit.io/shubhampathak/portfolio/icons/javascript-original.svg" },
-            { name: "React", icon: "https://ik.imagekit.io/shubhampathak/portfolio/icons/react-original.svg" },
-            { name: "Flask", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg", isDarkIcon: true },
-            { name: "Firebase", icon: "https://ik.imagekit.io/shubhampathak/portfolio/icons/firebase-plain.svg" }
-        ],
-        github: "",
         category: "personal"
     },
     "wink": {
