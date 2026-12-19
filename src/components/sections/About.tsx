@@ -103,15 +103,15 @@ export const About = () => {
                             <span className="text-text-primary font-bold">
                                 web
                             </span>
-                            {" "}and like working on the{" "}
+                            {" "}and like working on{" "}
                             <span className="text-text-primary font-bold">
-                                product
+                                product &amp; research
                             </span>
-                            {" "}side of things as well. I also like exploring and contributing to{" "}
+                            {" "}as well. I also love exploring new{" "}
                             <span className="text-text-primary font-bold">
                                 open source
                             </span>
-                            {" "}projects (I try :p), and yeah,{" "}
+                            {" "}projects and contributing (I try :p), and yeah,{" "}
                             <span className="text-text-primary font-bold">
                                 I use Arch btw :)
                             </span>
