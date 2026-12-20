@@ -68,6 +68,41 @@ export const projectDetails: Record<string, ProjectDetail> = {
         liveLink: "https://shonen-app.vercel.app/",
         category: "personal"
     },
+    "doorlist": {
+        id: "doorlist",
+        title: "Doorlist",
+        tagline: "A multi-event concert ticketing platform built with React, Bun, Express, MongoDB, and Redis, featuring a waiting room, seat reservations, and Razorpay checkout.",
+        timeline: "1 month",
+        role: "Full Stack Developer",
+        team: "Solo",
+        status: "Completed",
+        overview: "Doorlist is a multi-event concert ticketing platform for managing live shows, standing tickets, and numbered balcony seats. It handles waiting room admissions, 5-minute seat holds, revision-protected inventory commits, digital QR tickets, and an organizer workspace for publishing, check-in, cancellations, and analytics.",
+        features: [
+            "Event catalog with dedicated booking pages for standing tickets and numbered balcony seats (up to 4 per booking).",
+            "Admission waiting room backed by MongoDB or Redis sorted sets with atomic batching.",
+            "Compare-and-swap MongoDB inventory with 5-minute holds and idempotent checkout retries.",
+            "Simulated and Razorpay test-mode checkout with signed callback verification, webhooks, and payment reconciliation.",
+            "Private QR-coded digital tickets, PDF ticket/receipt downloads, and optional Google sign-in or emailed recovery links.",
+            "Organizer workspace for event publishing, staff permissions, QR door check-in, cancellations, refunds, audit logs, and analytics."
+        ],
+        techStack: [
+            { name: "React", icon: "https://ik.imagekit.io/shubhampathak/portfolio/icons/react-original.svg" },
+            { name: "Bun", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bun/bun-original.svg" },
+            { name: "Express.js", icon: "https://ik.imagekit.io/shubhampathak/portfolio/express.png?tr=f-auto,lo-true" },
+            { name: "MongoDB", icon: "https://ik.imagekit.io/shubhampathak/portfolio/icons/mongodb-original.svg" },
+            { name: "Redis", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" },
+            { name: "Razorpay", icon: "https://ik.imagekit.io/shubhampathak/portfolio/icons/razorpay.png" }
+        ],
+        image: "https://ik.imagekit.io/shubhampathak/portfolio/doorlist.png?tr=f-auto,lo-true",
+        screenshots: [
+            "https://ik.imagekit.io/shubhampathak/portfolio/doorlist_booking.png?tr=f-auto,lo-true",
+            "https://ik.imagekit.io/shubhampathak/portfolio/tickets.png?tr=f-auto,lo-true",
+            "https://ik.imagekit.io/shubhampathak/portfolio/tickets_2.png?tr=f-auto,lo-true"
+        ],
+        github: "",
+        liveLink: "https://doorlist-self.vercel.app/",
+        category: "personal"
+    },
     "tribunal": {
         id: "tribunal",
         title: "Tribunal",
