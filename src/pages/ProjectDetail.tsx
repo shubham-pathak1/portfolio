@@ -4,6 +4,7 @@ import { SEO } from "../components/SEO";
 import { ArrowLeft, ExternalLink, Github, Calendar, Users, Briefcase, CircleDot, Download, ArrowUpRight } from "lucide-react";
 import { projectDetails } from "../data/projectDetails";
 import { Layout } from "../components/Layout";
+import { DoorlistArchitecture } from "../components/DoorlistArchitecture";
 import { useTheme } from "../hooks/useTheme";
 
 export const ProjectDetail = () => {
@@ -122,7 +123,7 @@ export const ProjectDetail = () => {
 
                     {/* Hero Image */}
                     {project.image && !['orca', 'wink'].includes(project.id) && (
-                        <div className="mb-20 rounded-2xl overflow-hidden border border-border aspect-video bg-surface-hover">
+                        <div className={`mb-20 rounded-2xl overflow-hidden border border-border bg-surface-hover ${project.id === 'doorlist' ? '' : 'aspect-video'}`}>
                             <motion.img
                                 layoutId={`project-image-${project.id}`}
                                 src={project.image}
@@ -130,7 +131,7 @@ export const ProjectDetail = () => {
                                 loading="lazy"
                                 decoding="async"
                                 transition={{ type: "tween", duration: 0.4, ease: [0.25, 0.1, 0.25, 1] }}
-                                className="w-full h-full object-cover"
+                                className={project.id === 'doorlist' ? 'w-full h-auto block' : 'w-full h-full object-cover'}
                             />
                         </div>
                     )}
@@ -162,6 +163,8 @@ export const ProjectDetail = () => {
                                     </ul>
                                 </section>
                             )}
+
+                            {project.id === "doorlist" && <DoorlistArchitecture />}
 
                             {/* Screenshots Gallery (if available) */}
                             {project.screenshots && project.screenshots.length > 0 && (

@@ -129,11 +129,11 @@ export const projectDetails: Record<string, ProjectDetail> = {
     "orca": {
         id: "orca",
         title: "Orca",
-        tagline: "A lightweight local music player built with Rust and Slint. Currently at the latest v0.1.9 alpha version with 60+ GitHub stars and 250+ cumulative downloads.",
+        tagline: "A lightweight local music player built with Rust and Slint. Currently at the latest v0.10.0 alpha version with 60+ GitHub stars and 300+ cumulative downloads.",
         timeline: "Ongoing",
         role: "Lead Developer",
         team: "Solo",
-        status: "v0.1.9 Alpha Released",
+        status: "v0.10.0 Alpha Released",
         overview: "Orca is a desktop music player for local audio files. I started it because I wanted a minimal player with a clean UI and UX that stays lightweight and focused on everyday offline listening.",
         features: [
             "Offline playback, search, alphabetical browsing and nested music folders",
@@ -159,7 +159,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
             { name: "Lofty", icon: "https://ik.imagekit.io/shubhampathak/portfolio/rust.png?tr=f-auto,lo-true" }
         ],
         impact: [
-            "Currently at the latest v0.1.9 alpha version with 60+ GitHub stars and 250+ cumulative downloads.",
+            "Currently at the latest v0.10.0 alpha version with 60+ GitHub stars and 300+ cumulative downloads.",
             "Demonstrated that a native Rust and Slint desktop application can deliver a fluid UI with a minimal memory footprint."
         ],
         futurePlans: [
